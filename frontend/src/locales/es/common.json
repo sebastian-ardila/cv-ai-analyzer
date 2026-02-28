@@ -1,0 +1,11 @@
+{
+  "app_name": "CV Analyzer Pro",
+  "loading": "Cargando...",
+  "error": "Ocurrió un error",
+  "login": "Iniciar sesión",
+  "logout": "Cerrar sesión",
+  "dashboard": "Panel",
+  "vacancies": "Vacantes",
+  "candidates": "Candidatos",
+  "chat": "Chat IA"
+}
